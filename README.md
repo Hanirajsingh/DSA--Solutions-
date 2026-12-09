@@ -7,6 +7,7 @@ A collection of LeetCode problems solved in Java, organized by difficulty and to
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0125-valid-palindrome) |
+| [0234-palindrome-linked-list](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0344-reverse-string) |
 ## String
 |  |
@@ -25,6 +26,7 @@ A collection of LeetCode problems solved in Java, organized by difficulty and to
 ## Recursion
 |  |
 | ------- |
+| [0234-palindrome-linked-list](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/1922-count-good-numbers) |
 ## Memoization
@@ -56,4 +58,12 @@ A collection of LeetCode problems solved in Java, organized by difficulty and to
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0051-n-queens) |
+## Linked List
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0234-palindrome-linked-list) |
+## Stack
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
