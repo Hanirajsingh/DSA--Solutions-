@@ -6,6 +6,7 @@ A collection of LeetCode problems solved in Java, organized by difficulty and to
 ## Two Pointers
 |  |
 | ------- |
+| [0061-rotate-list](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0061-rotate-list) |
 | [0125-valid-palindrome](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0125-valid-palindrome) |
 | [0234-palindrome-linked-list](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0344-reverse-string) |
@@ -61,6 +62,7 @@ A collection of LeetCode problems solved in Java, organized by difficulty and to
 ## Linked List
 |  |
 | ------- |
+| [0061-rotate-list](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0061-rotate-list) |
 | [0234-palindrome-linked-list](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0234-palindrome-linked-list) |
 ## Stack
 |  |
