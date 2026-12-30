@@ -18,6 +18,7 @@ A collection of LeetCode problems solved in Java, organized by difficulty and to
 ## Math
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/1922-count-good-numbers) |
 ## Dynamic Programming
@@ -27,6 +28,7 @@ A collection of LeetCode problems solved in Java, organized by difficulty and to
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/1922-count-good-numbers) |
@@ -55,6 +57,7 @@ A collection of LeetCode problems solved in Java, organized by difficulty and to
 | ------- |
 | [0078-subsets](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0090-subsets-ii) |
+| [0231-power-of-two](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0231-power-of-two) |
 ## Algorithm X
 |  |
 | ------- |
