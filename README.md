@@ -58,6 +58,7 @@ A collection of LeetCode problems solved in Java, organized by difficulty and to
 | [0078-subsets](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0090-subsets-ii) |
 | [0231-power-of-two](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/0231-power-of-two) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/Hanirajsingh/DSA--Solutions-/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Algorithm X
 |  |
 | ------- |
