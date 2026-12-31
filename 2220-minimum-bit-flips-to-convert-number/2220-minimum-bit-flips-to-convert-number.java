@@ -1,14 +1,14 @@
 class Solution {
-    static int setbits(int n){
-        int count =0;
-        while (n!=0){
-            n=n&(n-1);
-            count++;
-        }
-        return count;
-    }
     public int minBitFlips(int start, int goal) {
-        return setbits(start^goal);
         
+    int ans = start^goal;
+    int count =0;
+    for (int i =0; i<31; i++){
+        if ((ans & (1<< i)) != 0){
+            count = count+1;
+        }
     }
+    return count;
+    }
+
 }
